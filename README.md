@@ -9,5 +9,5 @@ Example calling resize command:
 ```
 #!/usr/bin/env bash
 
-source "path/to/resize.sh"_
+source "path/to/resize.sh"
 ```
