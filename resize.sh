@@ -54,7 +54,7 @@ resize_image() {
 
 shopt -s nocaseglob
 
-for ext in jpg jpeg png heic webp avif; do
+for ext in jpg jpeg png heic webp avif tiff; do
     for file in *".${ext}"; do
         resize_image "${file}" "${ext}"
     done
